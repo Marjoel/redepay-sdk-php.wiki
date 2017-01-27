@@ -1,10 +1,3 @@
-### Tópicos:
-
-* [Transação](#transação)
-    * [Consulta de transação](#consulta-de-transação)
-
-## Transação
-### Consulta de Transação
 #### Requisição
 
 **negrito**: obrigatório
