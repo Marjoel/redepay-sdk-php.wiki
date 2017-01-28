@@ -34,5 +34,3 @@ $items = new array();
 $items[] = $itemA;
 $items[] = $itemB;
 ```
-
-5000,00 5000,00
