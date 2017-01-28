@@ -6,7 +6,7 @@
 
 |PARÂMETRO|TIPO|DESCRIÇÃO|
 |:--------|:---|:--------|
-|**order**|_object_|Objeto contendo todas informações do pedido.|
+|**order**|_Order_|Objeto contendo todas informações do pedido.|
 
 
 ```php
