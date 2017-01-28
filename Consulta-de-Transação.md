@@ -48,6 +48,6 @@ $transaction = $RedePay->transaction()->get("11b4a7d6-eab7-4139-82fd-21714a0e811
 |items.quantity|_string_|``` $transaction->getItems()[0]->getQuantity() ```|
 |items.freight|_string_|``` $transaction->getItems()[0]->getFreight() ```|
 |items.discount|_string_|``` $transaction->getItems()[0]->getDiscount() ```|
-|statusHistory|_StatusHistory[]_|``` $transaction->getStatusHistory() ```|
+|statusHistory|_History[]_|``` $transaction->getStatusHistory() ```|
 |statusHistory.status|_string_|``` $transaction->getStatusHistory()[0]->getStatus() ```|
 |statusHistory.date|_string_|``` $transaction->getStatusHistory()[0]->getDate() ```|
