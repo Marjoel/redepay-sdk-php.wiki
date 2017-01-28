@@ -15,10 +15,12 @@
 |urls|_Url[]_|$order->setUrls($urls)|
 
 |PARÂMETRO|TIPO|EXEMPLO|
+|:--------|:---|:--------|
 |**shipping**|_Shipping_|$order->setShipping($shipping)|
 |**shipping.cost**|_string_|$shipping.setCost("custo de envio")|
 
 |PARÂMETRO|TIPO|EXEMPLO|
+|:--------|:---|:--------|
 |**shipping.address**|_Address_|$shipping.setAddress($shippingAddress)|
 |shipping.address.alias|_string_|$shippingAddress.setAlias("alias")|
 |**shipping.address.street**|_string_|$shippingAddress.setStreet("rua")|
@@ -30,6 +32,7 @@
 |**shipping.address.state**|_string_|$shippingAddress.setState("uf")|
 
 |PARÂMETRO|TIPO|EXEMPLO|
+|:--------|:---|:--------|
 |**items**|_Item[]_|$order->setItems($items)|
 |**items.id**|_string_|$items[0]->setId("id")|
 |**items.description**|_string_|$items[0]->setDescription("descrição")|
@@ -39,6 +42,7 @@
 |items.discount|_string_|$items[0]->setDiscount("desconto")|
 
 |PARÂMETRO|TIPO|EXEMPLO|
+|:--------|:---|:--------|
 |customer|_Customer_|$order->setCustomer($customer)|
 |**customer.name**|_string_|$customer->setName("nome")|
 |**customer.email**|_string_|$customer->setEmail("email")|
@@ -50,9 +54,11 @@
 |**customer.phones.number**|_string_|$phones[0]->setNumber("11912345678")|
 
 |PARÂMETRO|TIPO|EXEMPLO|
+|:--------|:---|:--------|
 |settings|_Settings_|$order->setSettings($settings)|
 
 |PARÂMETRO|TIPO|EXEMPLO|
+|:--------|:---|:--------|
 |urls|_Url[]_|$order->setUrls($urls)|
 
 ```php
