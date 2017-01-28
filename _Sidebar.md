@@ -7,6 +7,6 @@
 
 **Recursos**
 
-* [[Criacão de Pedido]]
+* [[Criação de Pedido]]
 * [[Consulta de Pedido]]
 * [[Consulta de Transação]]
