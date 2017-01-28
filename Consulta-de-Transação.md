@@ -41,7 +41,7 @@ $transaction = $RedePay->transaction()->get("11b4a7d6-eab7-4139-82fd-21714a0e811
 |shipping.address.district|_string_|``` $transaction->getAddress()->getDistrict() ```|
 |shipping.address.city|_string_|``` $transaction->getAddress()->getCity() ```|
 |shipping.address.state|_string_|``` $transaction->getAddress()->getState() ```|
-|items|_Items[]_|``` $transaction->getItems() ```|
+|items|_Item[]_|``` $transaction->getItems() ```|
 |items.id|_string_|``` $transaction->getItems()[0]->getId() ```|
 |items.description|_string_|``` $transaction->getItems()[0]->getDescription() ```|
 |items.amount|_string_|``` $transaction->getItems()[0]->getAmount() ```|
