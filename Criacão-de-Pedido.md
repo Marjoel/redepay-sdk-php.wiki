@@ -6,10 +6,10 @@
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
-|**reference**|_string_|$order->setReference($reference)|
-|discount|_string_|$order->setDiscount($discount)|
+|**reference**|_string_|$order->setReference("referencia")|
+|discount|_string_|$order->setDiscount("desconto")|
 |**shipping**|_Shipping_|$order->setShipping($shipping)|
-|**shipping.cost**|_string_|$shipping.setCost($shippingCost)|
+|**shipping.cost**|_string_|$shipping.setCost("custo de envio")|
 |**shipping.address**|_Address_|$shipping.setAddress($shippingAddress)|
 |shipping.address.alias|_string_|$shippingAddress.setAlias("alias")|
 |**shipping.address.street**|_string_|$shippingAddress.setStreet("rua")|
