@@ -123,5 +123,4 @@ $order->setSettings($settings);
 $order->setUrls($urls);
 
 $newOrder = $RedePay->order()->create($order);
-print_r($newOrder);
 ```
