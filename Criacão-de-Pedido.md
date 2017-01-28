@@ -4,7 +4,6 @@
 
 **negrito**: obrigatório
 
-|PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
 |**reference**|_string_|$order->setReference("referencia")|
 |discount|_string_|$order->setDiscount("desconto")|
