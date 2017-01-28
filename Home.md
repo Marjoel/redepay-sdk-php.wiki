@@ -6,7 +6,7 @@
 
 ## Índice
 
-* Introdução *
+* Introdução
     * [[Home]]
     * [[Introdução]]
 * Recursos
