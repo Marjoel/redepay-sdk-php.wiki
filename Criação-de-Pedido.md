@@ -40,7 +40,7 @@ $shipping->setCost("5000"); // R$ 50,00
 $shipping->setAddress($address);
 
 /* Items */
-$item = new RedePay\Item\Item();
+$item = new \RedePay\Item\Item();
 $item->setId("1");
 $item->setAmount("500000"); // R$ 5.000,00
 $item->setQuantity("1");
