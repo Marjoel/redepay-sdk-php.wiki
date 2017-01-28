@@ -8,14 +8,13 @@ _O ```kind``` esperado é: "cpf"._
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
-|**kind**|_string_|$document->setKind("tipo do documento")|
-|**number**|_string_|$document->setNumber("número do documento")|
+|**kind**|_string_|$document->setKind($kind)|
+|**number**|_string_|$document->setNumber($number)|
 
 ```php
-$cpf = new \RedePay\Document\Document();
-$cpf.setKind("cpf");
-$cpf.setNumber("12345678900");
-
-$documents = new array();
-$documents[] = $cpf;
+$document = new \RedePay\Document\Document();
+$document->setKind("cpf");
+$document->setNumber("56442228533");
+$documents = array();
+$documents[] = $document;
 ```
