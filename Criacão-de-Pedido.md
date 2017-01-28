@@ -77,23 +77,7 @@
 |attempts|_string_|$settings->setAttempts("número de tentativas")|
 |shoppingCartRecovery|_[ShoppingCartRecovery](#shoppingcartrecovery)_|$settings->setShoppingCartRecovery($shoppingCartRecovery)|
 
-#### ShoppingCartRecovery
 
-|PARÂMETRO|TIPO|EXEMPLO|
-|:--------|:---|:--------|
-|enable|_boolean_|$url->setEnable(true)|
-|firstAlert|_integer_|$url->setFirstAlert(12)|
-|secondAlert|_integer_|$url->setSecondAlert(24)|
-|thirdAlert|_integer_|$url->setThirdAlert(48)|
-|fourthAlert|_integer_|$url->setFourthAlert(72)|
-|logoUrlAlert|_string_|$url->setLogoUrlAlert("https://www.ancorastore.com/logo.jpg")|
-
-#### Url
-
-|PARÂMETRO|TIPO|EXEMPLO|
-|:--------|:---|:--------|
-|**kind**|_string_|$url->setKind("redirect")|
-|**url**|_string_|$url->setUrl("http://www.ancorastore.com")|
 
 ```php
 $newOrder = $RedePay->order()->create($order);
