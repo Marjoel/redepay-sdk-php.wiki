@@ -6,8 +6,8 @@
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
-|**reference**|_string_|$order->setReference("referencia")|
-|discount|_string_|$order->setDiscount("desconto")|
+|**reference**|_string_|$order->setReference($reference)|
+|discount|_integer_|$order->setDiscount($discount)|
 |**shipping**|_[Shipping](https://github.com/Marjoel/redepay-sdk-php/wiki/Shipping)_|$order->setShipping($shipping)|
 |**items**|_[Item](https://github.com/Marjoel/redepay-sdk-php/wiki/Item)[]_|$order->setItems($items)|
 |customer|_[Customer](https://github.com/Marjoel/redepay-sdk-php/wiki/Customer)_|$order->setCustomer($customer)|
