@@ -8,8 +8,9 @@
 |:--------|:---|:--------|
 |discount|_string_|$order->setDiscount($discount)|
 |**reference**|_string_|$order->setReference($reference)|
-|customer|_Customer_|$order->setCustomer($customer)|
 |**shipping**|_Shipping_|$order->setShipping($shipping)|
+|**items**|_Item[]_|$order->setItems($items)|
+|customer|_Customer_|$order->setCustomer($customer)|
 |settings|_Settings_|$order->setSettings($settings)|
 |urls|_Url[]_|$order->setUrls($urls)|
 
