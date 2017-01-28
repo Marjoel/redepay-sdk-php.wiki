@@ -44,7 +44,7 @@ $transaction = $RedePay->transaction()->get("11b4a7d6-eab7-4139-82fd-21714a0e811
 |items|_array_|``` $transaction->getItems() ```|
 |items.id|_string_|``` $transaction->getItems()[0]->getId() ```|
 |items.description|_string_|``` $transaction->getItems()[0]->getDescription() ```|
-|items.total|_string_|``` $transaction->getItems()[0]->getTotal() ```|
+|items.amount|_string_|``` $transaction->getItems()[0]->getAmount() ```|
 |items.quantity|_string_|``` $transaction->getItems()[0]->getQuantity() ```|
 |items.freight|_string_|``` $transaction->getItems()[0]->getFreight() ```|
 |items.discount|_string_|``` $transaction->getItems()[0]->getDiscount() ```|
