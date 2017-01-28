@@ -30,7 +30,7 @@ $notification.setNumber("https://www.minhaloja.com.br/notification");
 /* define a URL para qual a loja receberá callbacks de alterações status dos pedidos */
 $orderNotification = new \RedePay\Url\Url();
 $orderNotification.setKind("orderNotification");
-$orderNotification.setNumber("https://www.minhaloja.com.br/notification");
+$orderNotification.setNumber("https://www.minhaloja.com.br/order-notification");
 
 $urls = new array();
 $urls[] = $redirect;
