@@ -8,12 +8,19 @@ _Os ```kind``` esperados são: "cellphone", "home" e "business", sendo "cellphon
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
-|**kind**|_string_|$phone->setKind("tipo")|
-|**number**|_string_|$phone->setNumber("número")|
+|**kind**|_string_|$phone->setKind($kind)|
+|**number**|_string_|$phone->setNumber($number)|
 
 ```php
-$phone = new \RedePay\Phone\Phone();
+$cellphone = new \RedePay\Phone\Phone();
+$cellphone->setKind("cellphone");
+$cellphone->setNumber("11999999999");
 
-$phone.setKind("cellphone"); // cellphone, home, business
-$phone.setNumber("11999999999");
+$home = new \RedePay\Phone\Phone();
+$home->setKind("home");
+$home->setNumber("1199999999");
+
+$phones = array();
+$phones[] = $cellphone;
+$phones[] = $home;
 ```
