@@ -18,7 +18,7 @@ $cellphone->setNumber("11999999999");
 $phones = array();
 $phones[] = $cellphone;
 
-$document = new RedePay\Document\Document();
+$document = new \RedePay\Document\Document();
 $document->setKind("cpf");
 $document->setNumber("56442228533");
 $documents = array();
