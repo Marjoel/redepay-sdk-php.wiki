@@ -4,7 +4,7 @@
 
 ```Importante! Esta SDK é opensource e não possui vínculo com a Rede ou Itaú.```
 
-### Índice
+## Índice
 
 * Introdução *
     * [[Home]]
