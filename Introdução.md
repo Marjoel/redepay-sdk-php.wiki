@@ -1,4 +1,3 @@
-#### Download
 [Clique aqui](https://github.com/Marjoel/redepay-sdk-php/releases "Rede Pay") para realizar o download da versão estável da SDK.
 
 #### Integração
