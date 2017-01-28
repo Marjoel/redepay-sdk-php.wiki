@@ -4,7 +4,7 @@
 
 **negrito**: obrigatório
 
-_O ```kind``` esperados é: "cpf"._
+_O ```kind``` esperado é: "cpf"._
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
