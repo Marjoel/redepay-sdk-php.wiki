@@ -1,6 +1,6 @@
 [Clique aqui](https://github.com/Marjoel/redepay-sdk-php/wiki/Integra%C3%A7%C3%A3o) para ver como importar e integrar a SDK em seu projeto.
 
-#### Requisição
+### Requisição
 
 **negrito**: obrigatório
 
@@ -14,22 +14,27 @@
 |settings|_Settings_|$order->setSettings($settings)|
 |urls|_Url[]_|$order->setUrls($urls)|
 
+#### Shipping
+
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
 |**shipping**|_Shipping_|$order->setShipping($shipping)|
 |**shipping.cost**|_string_|$shipping.setCost("custo de envio")|
+|**shipping.address**|_Address_|$shipping.setAddress($address)|
+
+#### Shipping -> Address
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
-|**shipping.address**|_Address_|$shipping.setAddress($shippingAddress)|
-|shipping.address.alias|_string_|$shippingAddress.setAlias("alias")|
-|**shipping.address.street**|_string_|$shippingAddress.setStreet("rua")|
-|**shipping.address.number**|_string_|$shippingAddress.setNumber("numero")|
-|shipping.address.complement|_string_|$shippingAddress.setComplement("complemento")|
-|**shipping.address.postalCode**|_string_|$shippingAddress.setPostalCode("cep")|
-|**shipping.address.district**|_string_|$shippingAddress.setDistrict("bairro")|
-|**shipping.address.city**|_string_|$shippingAddress.setCity("cidade")|
-|**shipping.address.state**|_string_|$shippingAddress.setState("uf")|
+|**address**|_Address_|$shipping.setAddress($address)|
+|address.alias|_string_|$address.setAlias("alias")|
+|**address.street**|_string_|$address.setStreet("rua")|
+|**address.number**|_string_|$address.setNumber("numero")|
+|address.complement|_string_|$address.setComplement("complemento")|
+|**address.postalCode**|_string_|$address.setPostalCode("cep")|
+|**address.district**|_string_|$address.setDistrict("bairro")|
+|**address.city**|_string_|$address.setCity("cidade")|
+|**address.state**|_string_|$address.setState("uf")|
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
