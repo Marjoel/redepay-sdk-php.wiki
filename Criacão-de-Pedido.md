@@ -26,6 +26,7 @@
 |**items.quantity**|_string_|$items[0]->setQuantity("quantidade")|
 |items.freight|_string_|$items[0]->setFreight("custo de envio")|
 |items.discount|_string_|$items[0]->setDiscount("desconto")|
+
 |customer|_Customer_|$order->setCustomer($customer)|
 |**customer.name**|_string_|$customer->setName("nome")|
 |**customer.email**|_string_|$customer->setEmail("email")|
