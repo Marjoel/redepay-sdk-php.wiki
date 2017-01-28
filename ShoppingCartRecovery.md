@@ -6,12 +6,12 @@
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
-|enable|_boolean_|$url->setEnable("ativo/inativo")|
-|firstAlert|_integer_|$url->setFirstAlert("primeiro alerta")|
-|secondAlert|_integer_|$url->setSecondAlert("segundo alerta")|
-|thirdAlert|_integer_|$url->setThirdAlert("terceiro alerta")|
-|fourthAlert|_integer_|$url->setFourthAlert("quarto alerta")|
-|logoUrlAlert|_string_|$url->setLogoUrlAlert("url do logo da loja")|
+|enable|_boolean_|$shoppingCartRecovery->setEnable("ativo/inativo")|
+|firstAlert|_integer_|$shoppingCartRecovery->setFirstAlert("primeiro alerta")|
+|secondAlert|_integer_|$shoppingCartRecovery->setSecondAlert("segundo alerta")|
+|thirdAlert|_integer_|$shoppingCartRecovery->setThirdAlert("terceiro alerta")|
+|fourthAlert|_integer_|$shoppingCartRecovery->setFourthAlert("quarto alerta")|
+|logoUrlAlert|_string_|$shoppingCartRecovery->setLogoUrlAlert("url do logo da loja")|
 
 ```php
 $shoppingCartRecovery = new \RedePay\ShoppingCartRecovery\ShoppingCartRecovery();
