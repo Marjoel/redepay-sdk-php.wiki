@@ -21,5 +21,5 @@ $address.setState("SP");
 
 $$shipping = new \RedePay\Shipping\Shipping();
 $shipping->setCost("5000"); // R$ 50,00
-$shipping->setPhones($address);
+$shipping->setAddress($address);
 ```
