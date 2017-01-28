@@ -15,7 +15,7 @@ $transaction = $RedePay->transaction()->get("11b4a7d6-eab7-4139-82fd-21714a0e811
 
 |CAMPO|TIPO|EXEMPLO|
 |:----|:---|:------|
-|id|_String_|``` $transaction->getId() ```|
+|id|_string_|``` $transaction->getId() ```|
 |reference|_string_|``` $transaction->getReference() ```|
 |status|_string_|``` $transaction->getStatus() ```|
 |amount|_string_|``` $transaction->getAmount() ```|
