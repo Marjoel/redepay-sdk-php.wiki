@@ -6,19 +6,19 @@
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
-|enable|_boolean_|$shoppingCartRecovery->setEnable("ativo/inativo")|
-|firstAlert|_integer_|$shoppingCartRecovery->setFirstAlert("primeiro alerta")|
-|secondAlert|_integer_|$shoppingCartRecovery->setSecondAlert("segundo alerta")|
-|thirdAlert|_integer_|$shoppingCartRecovery->setThirdAlert("terceiro alerta")|
-|fourthAlert|_integer_|$shoppingCartRecovery->setFourthAlert("quarto alerta")|
-|logoUrlAlert|_string_|$shoppingCartRecovery->setLogoUrlAlert("url do logo da loja")|
+|enable|_boolean_|$shoppingCartRecovery->setEnable($enable)|
+|firstAlert|_integer_|$shoppingCartRecovery->setFirstAlert(firstAlert)|
+|secondAlert|_integer_|$shoppingCartRecovery->setSecondAlert(secondAlert)|
+|thirdAlert|_integer_|$shoppingCartRecovery->setThirdAlert(thirdAlert)|
+|fourthAlert|_integer_|$shoppingCartRecovery->setFourthAlert(fourthAlert)|
+|logoUrlAlert|_string_|$shoppingCartRecovery->setLogoUrlAlert(logoUrlAlert)|
 
 ```php
 $shoppingCartRecovery = new \RedePay\ShoppingCartRecovery\ShoppingCartRecovery();
-
-$shoppingCartRecovery.setFirstAlert(12); // horas
-$shoppingCartRecovery.setSecondAlert(24); // horas
-$shoppingCartRecovery.setThirdAlert(48); // horas
-$shoppingCartRecovery.setFourthAlert(72); // horas
-$shoppingCartRecovery.setLogoUrlAlert("https://www.minhaloja.com.br/logo");
+$shoppingCartRecovery->setEnable(true);
+$shoppingCartRecovery->setFirstAlert(12); // horas
+$shoppingCartRecovery->setSecondAlert(24); // horas
+$shoppingCartRecovery->setThirdAlert(48); // horas
+$shoppingCartRecovery->setFourthAlert(72); // horas
+$shoppingCartRecovery->setLogoUrl("https://www.minhaloja.com.br/logo");
 ```
