@@ -45,25 +45,55 @@
 |freight|_string_|$item->setFreight("custo de envio")|
 |discount|_string_|$item->setDiscount("desconto")|
 
-|PARÂMETRO|TIPO|EXEMPLO|
-|:--------|:---|:--------|
-|customer|_Customer_|$order->setCustomer($customer)|
-|**customer.name**|_string_|$customer->setName("nome")|
-|**customer.email**|_string_|$customer->setEmail("email")|
-|**customer.documents**|_Document[]_|$customer->setDocuments($documents)|
-|**customer.documents.kind**|_string_|$documents[0]->setKind("cpf")|
-|**customer.documents.number**|_string_|$documents[0]->setNumber("12345678901")|
-|**customer.phones**|_Phone[]_|$customer->setPhones($phones)|
-|**customer.phones.kind**|_string_|$phones[0]->setKind("cellphone")|
-|**customer.phones.number**|_string_|$phones[0]->setNumber("11912345678")|
+#### Customer
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
-|settings|_Settings_|$order->setSettings($settings)|
+|**name**|_string_|$customer->setName("nome")|
+|**email**|_string_|$customer->setEmail("email")|
+|**documents**|_[Document](#document)[]_|$customer->setDocuments($documents)|
+|**phones**|_[Phone](#phone)[]_|$customer->setPhones($phones)|
+
+#### Document
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
-|urls|_Url[]_|$order->setUrls($urls)|
+|**kind**|_string_|$document->setKind("cpf")|
+|**number**|_string_|$document->setNumber("12345678901")|
+
+#### Phone
+
+|PARÂMETRO|TIPO|EXEMPLO|
+|:--------|:---|:--------|
+|**kind**|_string_|$phone->setKind("cellphone")|
+|**number**|_string_|$phone->setNumber("11912345678")|
+
+#### Settings
+
+|PARÂMETRO|TIPO|EXEMPLO|
+|:--------|:---|:--------|
+|expireAt|_string_|$settings->setExpireAt("2029-07-16T19:20:30+01:00")|
+|**maxInstallments**|_string_|$settings->setMaxInstallments("máximo de parcelas")|
+|attempts|_string_|$settings->setAttempts("número de tentativas")|
+|shoppingCartRecovery|_[ShoppingCartRecovery](#shoppingcartrecovery)_|$settings->setShoppingCartRecovery($shoppingCartRecovery)|
+
+#### ShoppingCartRecovery
+
+|PARÂMETRO|TIPO|EXEMPLO|
+|:--------|:---|:--------|
+|enable|_boolean_|$url->setEnable(true)|
+|firstAlert|_integer_|$url->setFirstAlert(12)|
+|secondAlert|_integer_|$url->setSecondAlert(24)|
+|thirdAlert|_integer_|$url->setThirdAlert(48)|
+|fourthAlert|_integer_|$url->setFourthAlert(72)|
+|logoUrlAlert|_string_|$url->setLogoUrlAlert("https://www.ancorastore.com/logo.jpg")|
+
+#### Url
+
+|PARÂMETRO|TIPO|EXEMPLO|
+|:--------|:---|:--------|
+|**kind**|_string_|$url->setKind("redirect")|
+|**url**|_string_|$url->setUrl("http://www.ancorastore.com")|
 
 ```php
 $newOrder = $RedePay->order()->create($order);
