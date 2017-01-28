@@ -33,7 +33,7 @@ $transaction = $RedePay->transaction()->get("11b4a7d6-eab7-4139-82fd-21714a0e811
 |shipping|_Shipping_|``` $transaction->getShipping() ```|
 |shipping.cost|_string_|``` $transaction->getShipping()->getCost() ```|
 |shipping.trackingNumber|_string_|``` $transaction->getShipping()->getTrackingNumber() ```|
-|shipping.address|object|``` $transaction->getAddress() ```|
+|shipping.address|_Address_|``` $transaction->getAddress() ```|
 |shipping.address.street|_string_|``` $transaction->getAddress()->getStreet() ```|
 |shipping.address.number|_string_|``` $transaction->getAddress()->getNumber() ```|
 |shipping.address.complement|_string_|``` $transaction->getAddress()->getComplement() ```|
