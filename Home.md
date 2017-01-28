@@ -3,3 +3,13 @@
 <p align="center">Documentação da SDK de Integração do Rede Pay - PHP</p>
 
 ```Importante! Esta SDK é opensource e não possui vínculo com a Rede ou Itaú.```
+
+### Índice
+
+* Introdução *
+    * [[Home]]
+    * [[Introdução]]
+* Recursos
+    * [[Criação de Pedido]]
+    * [[Consulta de Pedido]]
+    * [[Consulta de Transação]]
