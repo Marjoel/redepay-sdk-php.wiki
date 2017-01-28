@@ -10,5 +10,5 @@
 
 
 ```php
-$transaction = $RedePay->transaction()->get("22b1a7d3-eab2-4121-81fd-22914a0e811d");
+$order = $RedePay->order()->get("22b1a7d3-eab2-4121-81fd-22914a0e811d");
 ```
