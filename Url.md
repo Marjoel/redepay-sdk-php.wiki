@@ -8,31 +8,31 @@ _Os ```kind``` esperados são: "redirect", "cancel", "notification" e "orderNoti
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
-|**kind**|_string_|$phone->setKind("tipo")|
-|**number**|_string_|$phone->setNumber("número")|
+|**kind**|_string_|$phone->setKind($kind)|
+|**url**|_string_|$phone->setNumber($url)|
 
 ```php
 /* define a URL para qual o comprador será direcionado após concluir a compra */
 $redirect = new \RedePay\Url\Url();
-$redirect.setKind("redirect");
-$redirect.setNumber("https://www.minhaloja.com.br/redirect");
+$redirect->setKind("redirect");
+$redirect->setUrl("https://www.minhaloja.com.br/redirect");
 
 /* define a URL para qual o comprador será direcionado após cancelar a compra */
 $cancel = new \RedePay\Url\Url();
-$cancel.setKind("cancel");
-$cancel.setNumber("https://www.minhaloja.com.br/cancel");
+$cancel->setKind("cancel");
+$cancel->setUrl("https://www.minhaloja.com.br/cancel");
 
 /* define a URL para qual a loja receberá callbacks de alterações status das transações */
 $notification = new \RedePay\Url\Url();
-$notification.setKind("notification");
-$notification.setNumber("https://www.minhaloja.com.br/notification");
+$notification->setKind("notification");
+$notification->setUrl("https://www.minhaloja.com.br/notification");
 
 /* define a URL para qual a loja receberá callbacks de alterações status dos pedidos */
 $orderNotification = new \RedePay\Url\Url();
-$orderNotification.setKind("orderNotification");
-$orderNotification.setNumber("https://www.minhaloja.com.br/order-notification");
+$orderNotification->setKind("orderNotification");
+$orderNotification->setUrl("https://www.minhaloja.com.br/order-notification");
 
-$urls = new array();
+$urls = array();
 $urls[] = $redirect;
 $urls[] = $cancel;
 $urls[] = $notification;
