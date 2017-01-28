@@ -6,6 +6,7 @@
 |:--------|:---|:--------|
 |**transactionId**|_string_|Id de uma transação.|
 
+
 ```php
 $transaction = $RedePay->transaction()->get("11b4a7d6-eab7-4139-82fd-21714a0e811c");
 ```
