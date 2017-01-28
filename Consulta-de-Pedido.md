@@ -8,7 +8,8 @@
 |:--------|:---|:--------|
 |**orderId**|_string_|Id de um pedido.|
 
-
 ```php
 $order = $RedePay->order()->get("22b1a7d3-eab2-4121-81fd-22914a0e811d");
 ```
+
+_Em breve mais detalhes_
