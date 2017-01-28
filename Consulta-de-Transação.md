@@ -1,3 +1,5 @@
+[Clique aqui](https://github.com/Marjoel/redepay-sdk-php/wiki/Integra%C3%A7%C3%A3o) para ver como realizar a integração.
+
 #### Requisição
 
 **negrito**: obrigatório
