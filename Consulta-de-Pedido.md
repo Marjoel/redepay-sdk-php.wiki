@@ -26,7 +26,6 @@ $order = $RedePay->order()->get("22b1a7d3-eab2-4121-81fd-22914a0e811d");
 |customer.email|_string_|``` $order->getCustomer()->getEmail() ```|
 |shipping|_object_|``` $order->getShipping() ```|
 |shipping.cost|_string_|``` $order->getShipping()->getCost() ```|
-|shipping.trackingNumber|_string_|``` $order->getShipping()->getTrackingNumber() ```|
 |shipping.address|object|``` $order->getAddress() ```|
 |shipping.address.street|_string_|``` $order->getAddress()->getStreet() ```|
 |shipping.address.number|_string_|``` $order->getAddress()->getNumber() ```|
