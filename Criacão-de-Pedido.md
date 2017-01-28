@@ -55,7 +55,7 @@ $items[] = $item;
 $cellphone = new \RedePay\Phone\Phone();
 $cellphone.setKind("cellphone");
 $cellphone.setNumber("11999999999");
-$phones[] = new Array();
+$phones[] = new array();
 $phones[] = $cellphone;
 
 $cpf = new \RedePay\Document\Document();
