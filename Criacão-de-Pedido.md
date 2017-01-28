@@ -20,6 +20,12 @@
 |**shipping.address.city**|_string_|$shippingAddress.setCity("cidade")|
 |**shipping.address.state**|_string_|$shippingAddress.setState("uf")|
 |**items**|_Item[]_|$order->setItems($items)|
+|**items.id**|_string_|$items[0]->setId("id")|
+|**items.description**|_string_|$items[0]->setDescription("descrição")|
+|**items.amount**|_string_|$items[0]->setAmount("valor")|
+|**items.quantity**|_string_|$items[0]->setQuantity("quantidade")|
+|items.freight|_string_|$items[0]->setFreight("custo de envio")|
+|items.discount|_string_|$items[0]->setDiscount("desconto")|
 |customer|_Customer_|$order->setCustomer($customer)|
 |settings|_Settings_|$order->setSettings($settings)|
 |urls|_Url[]_|$order->setUrls($urls)|
