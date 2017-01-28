@@ -10,7 +10,12 @@
 
 
 ```php
-$response = $RedePay->order()->create($order);
+$newOrder = $RedePay->order()->create($order);
 ```
+#### Resposta
 
-_Em breve mais detalhes_
+|CAMPO|TIPO|EXEMPLO|
+|:----|:---|:------|
+|id|_string_|``` $newOrder->getId() ```|
+|creationDate|_string_|``` $newOrder->getCreationDate() ```|
+|reference|_string_|``` $newOrder->getReference() ```|
