@@ -15,6 +15,7 @@
 
 ```php
 $shoppingCartRecovery = new \RedePay\ShoppingCartRecovery\ShoppingCartRecovery();
+
 $shoppingCartRecovery.setFirstAlert("12");
 $shoppingCartRecovery.setSecondAlert("24");
 $shoppingCartRecovery.setThirdAlert("48");
