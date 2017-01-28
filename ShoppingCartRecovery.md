@@ -16,9 +16,9 @@
 ```php
 $shoppingCartRecovery = new \RedePay\ShoppingCartRecovery\ShoppingCartRecovery();
 
-$shoppingCartRecovery.setFirstAlert("12");
-$shoppingCartRecovery.setSecondAlert("24");
-$shoppingCartRecovery.setThirdAlert("48");
-$shoppingCartRecovery.setFourthAlert("72");
+$shoppingCartRecovery.setFirstAlert(12); // horas
+$shoppingCartRecovery.setSecondAlert(24); // horas
+$shoppingCartRecovery.setThirdAlert(48); // horas
+$shoppingCartRecovery.setFourthAlert(72); // horas
 $shoppingCartRecovery.setLogoUrlAlert("https://www.minhaloja.com.br/logo");
 ```
