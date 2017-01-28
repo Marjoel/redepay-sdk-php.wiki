@@ -18,7 +18,11 @@
 ```php
 $address = new \RedePay\Address\Address();
 
-$address.setAlias("alias")
-$address.setStreet("rua")
-$address.setComplement("complemento")
+$address.setAlias("Comercial");
+$address.setStreet("Av. Marcos Penteado de Ulhôa Rodrigues");
+$address.setComplement("Torre Jacarandá");
+$address.setPostalCode("06460040");
+$address.setDistrict("Tamboré");
+$address.setCity("Barueri");
+$address.setState("SP");
 ```
