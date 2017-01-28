@@ -6,8 +6,8 @@
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
-|discount|_string_|$order->setDiscount("1")|
-|**reference**|_string_|$order->setReference("AncoraStore_1233")|
+|discount|_string_|$order->setDiscount($discount)|
+|**reference**|_string_|$order->setReference($reference)|
 |customer|_Customer_|$order->setCustomer($customer)|
 |**shipping**|_Shipping_|$order->setShipping($shipping)|
 |settings|_Settings_|$order->setSettings($settings)|
