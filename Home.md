@@ -8,7 +8,7 @@
 
 * Introdução
     * [[Home]]
-    * [[Introdução]]
+    * [[Integração]]
 * Recursos
     * [[Criação de Pedido]]
     * [[Consulta de Pedido]]
