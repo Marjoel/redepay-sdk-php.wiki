@@ -27,14 +27,14 @@
 |items.freight|_string_|$items[0]->setFreight("custo de envio")|
 |items.discount|_string_|$items[0]->setDiscount("desconto")|
 |customer|_Customer_|$order->setCustomer($customer)|
-|**name**|_string_|$customer->setName("nome")|
-|**email**|_string_|$customer->setEmail("email")|
-|**documents**|_Document[]_|$customer->setDocuments($documents)|
-|**kind**|_string_|$documents[0]->setKind("cpf")|
-|**number**|_string_|$documents[0]->setNumber("12345678901")|
-|**phones**|_Phone[]_|$customer->setPhones($phones)|
-|**kind**|_string_|$phones[0]->setKind("cellphone")|
-|**number**|_string_|$phones[0]->setNumber("11912345678")|
+|**customer.name**|_string_|$customer->setName("nome")|
+|**customer.email**|_string_|$customer->setEmail("email")|
+|**customer.documents**|_Document[]_|$customer->setDocuments($documents)|
+|**customer.documents.kind**|_string_|$documents[0]->setKind("cpf")|
+|**customer.documents.number**|_string_|$documents[0]->setNumber("12345678901")|
+|**customer.phones**|_Phone[]_|$customer->setPhones($phones)|
+|**customer.phones.kind**|_string_|$phones[0]->setKind("cellphone")|
+|**customer.phones.number**|_string_|$phones[0]->setNumber("11912345678")|
 |settings|_Settings_|$order->setSettings($settings)|
 |urls|_Url[]_|$order->setUrls($urls)|
 
