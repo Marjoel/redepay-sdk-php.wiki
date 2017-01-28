@@ -4,15 +4,9 @@
 
 **negrito**: obrigatório
 
-|PARÂMETRO|TIPO|EXEMPLO|
+|PARÂMETRO|TIPO|DESCRIÇÃO|
 |:--------|:---|:--------|
-|**reference**|_string_|$order->setReference($reference)|
-|**shipping**|_Shipping_|$order->setShipping($shipping)|
-|**items**|_Item[]_|$order->setItems($items)|
-|discount|_string_|$order->setDiscount($discount)|
-|customer|_Customer_|$order->setCustomer($customer)|
-|settings|_Settings_|$order->setSettings($settings)|
-|urls|_Url[]_|$order->setUrls($urls)|
+|**orderId**|_string_|Id de um pedido.|
 
 ```php
 $order = $RedePay->order()->get("22b1a7d3-eab2-4121-81fd-22914a0e811d");
