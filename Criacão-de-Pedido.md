@@ -14,15 +14,14 @@
 |settings|_[Settings](#shipping)_|$order->setSettings($settings)|
 |urls|_[Url](#shipping)[]_|$order->setUrls($urls)|
 
-#### Shipping
+#### Order -> Shipping
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
-|**shipping**|_Shipping_|$order->setShipping($shipping)|
-|**shipping.cost**|_string_|$shipping.setCost("custo de envio")|
-|**shipping.address**|_Address_|$shipping.setAddress($address)|
+|**cost**|_string_|$shipping.setCost("custo de envio")|
+|**address**|_Address_|$shipping.setAddress($address)|
 
-#### Shipping -> Address
+#### Order -> Shipping -> Address
 
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
