@@ -4,9 +4,15 @@
 
 **negrito**: obrigatório
 
-|PARÂMETRO|TIPO|DESCRIÇÃO|
+|PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
-|**order**|_Order_|Objeto contendo todas informações do pedido.|
+|**reference**|_string_|$order->setReference($reference)|
+|**shipping**|_Shipping_|$order->setShipping($shipping)|
+|**items**|_Item[]_|$order->setItems($items)|
+|discount|_string_|$order->setDiscount($discount)|
+|customer|_Customer_|$order->setCustomer($customer)|
+|settings|_Settings_|$order->setSettings($settings)|
+|urls|_Url[]_|$order->setUrls($urls)|
 
 
 ```php
