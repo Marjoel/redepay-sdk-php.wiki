@@ -15,5 +15,5 @@
 $tracking = new \RedePay\Tracking\Tracking();
 $tracking->setCode("DM999999999BR");
 
-$RedePay->tracking()->delete($tracking, "11b4a7d6-eab7-4139-82fd-21714a0e811c");
+$RedePay->tracking()->create($tracking, "11b4a7d6-eab7-4139-82fd-21714a0e811c");
 ```
