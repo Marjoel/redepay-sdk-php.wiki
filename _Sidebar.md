@@ -8,6 +8,8 @@
 * [[Criação de Pedido]]
 * [[Consulta de Pedido]]
 * [[Consulta de Transação]]
+* [[Inclusão de Código de Rastreio]]
+* [[Exclusão de Código de Rastreio]]
 
 **Ajuda**
 * [[Address]]
