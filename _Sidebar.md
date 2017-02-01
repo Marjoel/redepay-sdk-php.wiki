@@ -18,4 +18,5 @@
 * [[Settings]]
 * [[Shipping]]
 * [[ShoppingCartRecovery]]
+* [[Tracking]]
 * [[Url]]
