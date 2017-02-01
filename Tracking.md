@@ -4,6 +4,8 @@
 
 **negrito**: obrigatório
 
+_As ```reason``` esperadas são: "BAD_TRACKING_NUMBER", "PACKAGE_RETURNED", "PACKAGE_LOST", "TRANSACTION_REVERTED", "TRANSACTION_CHERGED_BACK" e "OTHER_REASONS"._
+
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
 |code|_string_|$tracking.setCode($code)|
