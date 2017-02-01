@@ -7,7 +7,7 @@
 |PARÂMETRO|TIPO|EXEMPLO|
 |:--------|:---|:--------|
 |**tracking**|_[Tracking](https://github.com/Marjoel/redepay-sdk-php/wiki/Tracking)_|$RedePay->transaction->create($tracking, $transactionId)|
-|**transactionId**|_[Item](https://github.com/Marjoel/redepay-sdk-php/wiki/Item)[]_|$RedePay->transaction->create($tracking, $transactionId)|
+|**transactionId**|_string_|$RedePay->transaction->create($tracking, $transactionId)|
 
 #### Exemplo
 
